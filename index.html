@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141218"><title>MD3 Music</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="player">
+  <header><span class="music-icon">♪</span><span>NOW PLAYING</span><i></i></header>
+  <div class="art"><img id="cover" src="/covers/default.svg" alt="Обложка"></div>
+  <section class="track"><div><h1 id="title">Загрузка...</h1><p id="artist">MD3 Music Player</p></div><span class="heart">♡</span></section>
+  <div class="progress"><input id="seek" type="range" min="0" max="1000" value="0"><div><span id="current">0:00</span><span id="duration">0:00</span></div></div>
+  <nav class="controls"><button id="prev" aria-label="Предыдущий">|‹</button><button id="play" class="play" aria-label="Воспроизвести">▶</button><button id="next" aria-label="Следующий">›|</button></nav>
+  <footer><span id="count">0 треков</span><label>♪ <input id="volume" type="range" min="0" max="1" step=".01" value=".8"></label><button id="list" aria-label="Плейлист">☷</button></footer>
+  <div id="playlist" class="playlist" hidden></div>
+  <audio id="audio" preload="metadata"></audio>
+</main>
+<script src="/app.js"></script>
+</body></html>
